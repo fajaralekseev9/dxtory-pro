@@ -75,3 +75,4 @@ Dumps are written to `%LOCALAPPDATA%\Dxtory Pro\Crashes` and can be attached to 
 Dxtory is a trademark of its original developer, and Dxtory Pro is distributed independently of that project. DirectX, NVENC, QuickSync, and Windows are marks of their respective owners. Builds target Windows 10 and Windows 11 on x64 processors with current GPU drivers.
 
 <!-- m:8cc83a9dbd -->
+
